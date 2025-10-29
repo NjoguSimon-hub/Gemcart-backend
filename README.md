@@ -1,3 +1,32 @@
+<<<<<<< HEAD
+# Image Uploads, Orders, and Checkers
+
+My contribution to the GemCart backend project.
+
+## Features Implemented
+
+### 1. Orders Management
+- Create orders with multiple items
+- Get user orders
+- Order validation
+- Total calculation
+
+### 2. Image Upload
+- Upload product images
+- File type validation (png, jpg, jpeg, gif, webp)
+- File size validation (max 5MB)
+- Secure filename handling
+
+### 3. Validators/Checkers
+- Order data validation
+- Image file validation
+- Error handling
+
+## Files
+- `routes/orders.py` - Order management endpoints
+- `routes/image_upload.py` - Image upload endpoint
+- `validators.py` - Validation decorators
+=======
 # Gemcart Backend
 
 A Flask-based REST API for a jewelry e-commerce platform.
@@ -47,3 +76,4 @@ python run.py
 SQLite database will be created automatically on first run.
 
 [Render] https://gemcart-backend.onrender.com
+>>>>>>> 1d67dc3b832b8ca81cca5f663802bf89335c9101
