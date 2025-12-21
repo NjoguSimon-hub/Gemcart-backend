@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Image Uploads, Orders, and Checkers
 
 My contribution to the GemCart backend project.
@@ -75,5 +75,3 @@ python run.py
 
 SQLite database will be created automatically on first run.
 
-[Render] https://gemcart-backend.onrender.com
->>>>>>> 1d67dc3b832b8ca81cca5f663802bf89335c9101
